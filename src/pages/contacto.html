@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+<link rel="stylesheet" href="/src/css/style.css">
+<link rel="stylesheet" href="/src/css/contacto.css">
+</head>
+<body>
+<!--Barra de navegación-->
+<nav class="bg-neutral-primary fixed w-full z-20 top-0 start-0 border-b border-default">
+  <div class="max-w-screen-xl flex flex-wrap  justify-between mx-auto p-4">
+    <a href="#" class="flex  space-x-3 rtl:space-x-reverse">
+        <img src="/public/images/logo.png" class="h-7" alt="logo zara" />
+        <span class="self-center text-xl text-heading font-semibold whitespace-nowrap"></span>
+    </a>
+    <button data-collapse-toggle="navbar-default" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-body rounded-base md:hidden hover:bg-neutral-secondary-soft hover:text-heading focus:outline-none focus:ring-2 focus:ring-neutral-tertiary" aria-controls="navbar-default" aria-expanded="false">
+        <span class="sr-only">Open main menu</span>
+        <svg class="w-6 h-6" aria-hidden="true" xmlns="#" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M5 7h14M5 12h14M5 17h14"/></svg>
+    </button>
+    <div class="hidden w-full md:block md:w-auto" id="navbar-default">
+      <ul class="font-medium flex flex-col p-4 md:p-0 mt-4 border border-default rounded-base bg-neutral-secondary-soft md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0 md:border-0 md:bg-neutral-primary">
+        <li>
+          <a href="/index.html" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Home</a>
+        </li>
+        <li>
+          <a href="/src/pages/nosotros.html" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Acerca de Nosotros</a>
+        </li>
+        <li>
+          <a href="/src/pages/productos.html" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Productos</a>
+        </li>
+
+        <li>
+          <a href="/src/pages/contacto.html" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Contacto</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<br><br><hr><br><br>
+
+            <h2>Registro de Usuario</h2>
+            <hr><br>
+
+        <from action="#">
+            <label for="nombre">Ingrese su nombre:</label>
+            <br>
+            <input type="text" id="nombre" placeholder="nombre" required minlength="3"
+            maxlength="20"><br><br>
+            <label for="email">Ingrese su email:</label>
+            <br>
+            <input type="email" id="email" placeholder="email" required><br><br>
+            <label for="password">Ingrese su contraseña:</label>
+            <br>
+            <input type="password" id="password" placeholder="password" required minlength="8"
+            maxlength="15"><br><br>
+            <label for="password">Ingrese su telefono:</label>
+            <br>
+            <input type="tel" id="telefono" placeholder="telefono" required minlength="10"
+            maxlength="10"><br><br>
+            <label for="fecha">Ingrese su fecha de nacimiento:</label>
+            <br>
+            <input type="date" id="fecha" placeholder="fecha" required><br><br>
+            <label>Género:</label>
+            <br>
+            <label for="masculino">
+            <input type="radio" id="masculino" name="genero">
+            Masculino
+            </label>
+            <label for="femenino">
+            <input type="radio" id="femenino" name="genero">
+            Femenino
+            </label><br><br>
+
+            <label for="direccion">Ingrese su dirección:</label>
+            <br>
+            <textarea name="direccion" id="direccion" cols="50" rows="10"></textarea>
+            <br><br>
+
+
+                <div>
+                    <button type="submit">Registrar</button>
+                    <button type="reset">Cancelar</button>
+                </div>  
+        </from>
+    </div>
+
+    
+</body>
+</html>

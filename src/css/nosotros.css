@@ -1,0 +1,39 @@
+.contenedor-principal{
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    column-gap: 10px;
+    row-gap: 10px;
+    height: 200px;
+}
+
+.caja{
+    background: #0e6ac0;
+    padding: 20px;
+    font-size: 20px;
+    text-align: center;
+    color: var(--blanco);
+}
+
+.caja1 {
+    grid-area: 1/1/1/4;
+    border-radius: 15px;
+}
+.caja2 {
+    grid-area: 2/1/4/1;
+    border-radius: 15px;
+}
+
+.caja3{
+    grid-area: 2/2/2/3;
+    border-radius: 15px;
+}
+
+.caja4{
+    grid-area: 2/3/2/4;
+    border-radius: 15px;
+}
+
+.caja5{
+    grid-area: 3/2/3/4;
+    border-radius: 15px;
+}

@@ -1,0 +1,128 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*1.Variables de color*/
+:root{
+--primario: #0e6ac0;
+--secundario: #ABDADC;
+--fondo: #9CC6DB;
+--texto: #061E29;
+--blanco: #F4F4F4;
+}
+
+/*Selector universal*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+}
+
+/*Selector el tipo*/
+body{
+    background-color: var(--fondo);
+    color: var(--texto);
+    line-height: 1.6;
+    padding: 20px;
+}
+
+nav{
+    background: linear-gradient(135deg, #6AECE1, #26CCC2, #005461 );
+    padding: 15px 30px;
+    display: flex;
+    justify-content: flex end;
+    align-items: center;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #BDE8F5;
+    margin-bottom: 40px;
+}
+
+section{
+    background-color: var(--secundario);
+    color: var(--texto);
+    
+    
+}
+
+/*Selector de clase*/
+.fondo{
+    background-image: url(/public/images/fondo.jpg) ;
+    background-size: 500px; 
+    
+}
+
+.nav-enlace {
+    color: var(--texto);
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 400;
+    padding: 8px 16px;
+    transition: all o,3s ease;
+display: flex;
+}
+
+.nav-enlace:hover {
+    background: var(--secundario);
+    transform: translasteY(-2px);
+}
+
+/*Selector por id*/
+#container{
+    display: flex;
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+/**/
+
+.parrafo {
+    background: var(--secundario);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px #0e6ac0;
+    min-height: 400px;
+    border-top: 5px solid var(--secundario);
+}
+
+.contenido-aside{
+    background: var(--secundario);
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 5px 15px #0e6ac0;
+    min-height: 100px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.contenido-aside h1{
+    color: var(--blanco);
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+    border-bottom: 2px solid var(--primario);
+    padding-bottom: 10px;
+}
+
+.logo{
+    width: 100%;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.logo:hover {
+    transform: scale(1.03);
+}
+
+
+footer{
+    background: var(--secundario);
+    padding: 30px;
+    border-radius: 10px;
+    min-height: 10px;
+
+}
+
+
+

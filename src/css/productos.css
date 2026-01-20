@@ -1,0 +1,27 @@
+
+
+
+.mi-nav{
+    background: linear-gradient(135deg, #6AECE1, #26CCC2, #005461 );
+    padding: 15px 30px;
+    display: flex;
+    justify-content: flex end;
+    align-items: center;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #BDE8F5;
+    margin-bottom: 40px;
+}
+
+
+
+.carousel-item img {
+    max-height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+
+
+
+
+
