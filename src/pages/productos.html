@@ -14,43 +14,42 @@
 
 <body>
 <!--NAVBAR-->
-    <nav class="nav-enlace navbar navbar-expand-lg navbar-light mi-nav">
-<div class="container-fluid">
-    <a class="navbar-brand" href="#">ZARA</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll" aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
-    <span class="navbar-toggler-icon"></span>
+<nav class="bg-neutral-primary  border-b border-default">
+  <div class="max-w-screen-xl flex flex-wrap  justify-between mx-auto p-4">
+    <a href="#" class="flex  space-x-3 rtl:space-x-reverse">
+        <img src="images/logo.png" class="h-7" alt="logo zara" />
+        <span class="self-center text-xl text-heading font-semibold whitespace-nowrap"></span>
+    </a>
+    <button data-collapse-toggle="navbar-default" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-body rounded-base md:hidden hover:bg-neutral-secondary-soft hover:text-heading focus:outline-none focus:ring-2 focus:ring-neutral-tertiary" aria-controls="navbar-default" aria-expanded="false">
+        <span class="sr-only">Open main menu</span>
+        <svg class="w-6 h-6" aria-hidden="true" xmlns="#" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M5 7h14M5 12h14M5 17h14"/></svg>
     </button>
-    <div class="collapse navbar-collapse" id="navbarScroll">
-    <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll" style="--bs-scroll-height: 100px;">
-        <li class="nav-item">
-        <a class="nav-link active" aria-current="page" href="/index.html" target="_black">Home</a>
+    <div class="hidden w-full md:block md:w-auto" id="navbar-default">
+      <ul class="font-medium flex flex-col p-4 md:p-0 mt-4 border border-default rounded-base bg-neutral-secondary-soft md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0 md:border-0 md:bg-neutral-primary">
+        <li>
+          <a href="/index.html" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Home</a>
         </li>
-        <li class="nav-item">
-        <a class="nav-link" href="/pages/nosotros.html" target="_black">Nosotros</a>
+        <li>
+          <a href="/src/pages/nosotros.html" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Acerca de Nosotros</a>
         </li>
-        <li class="nav-item dropdown">
-        <a class="nav-link dropdown-toggle" href="#" id="navbarScrollingDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-            Categorias
-        </a>
-        <ul class="dropdown-menu" aria-labelledby="navbarScrollingDropdown">
-            <li><a class="dropdown-item" href="#">Adultos/as</a></li>
-            <li><a class="dropdown-item" href="#">Niños/as</a></li>
-            <li><hr class="dropdown-divider"></li>
-            <li><a class="dropdown-item" href="#">Something else here</a></li>
-        </ul>
+        <li>
+          <a href="/src/pages/productos.html" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Productos</a>
         </li>
-        <li class="nav-item">
-        <a class="nav-link active" aria-current="page" href="/pages/contacto.html" target="_black">Contacto</a>
+
+        <li>
+          <a href="/src/pages/contacto.html" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Contacto</a>
         </li>
-    </ul>
-    <form class="d-flex">
-        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
-        <button class="btn btn-outline-success" type="submit">Buscar</button>
-    </form>
+        <li>
+          <a href="/src/pages/prueba.html" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Prueba</a>
+        </li>
+      </ul>
     </div>
-</div>
+  </div>
 </nav>
 
+<div id="banner" class="bg-black text-white text-center py-4 cursor-pointer select-none">
+    ENVÍO GRATUITO EN PEDIDOS SUPERIOES A $50
+</div>
 <!--CARRUSEL-->
 
 <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
@@ -115,5 +114,6 @@
         <address>Dirección: Centro comercial Quicentro Shopping, en la Avenida Naciones Unidas con Avenida 6 de Diciembre</address>
 </footer>
 
+<script type="module" src="/src/js/productos.js"></script>
 </body>
 </html>
